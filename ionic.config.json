@@ -1,0 +1,7 @@
+{
+  "name": "myjsonapp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
